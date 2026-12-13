@@ -69,7 +69,7 @@
     "webpack-cli": "3.3.12",
     "webpack-dev-middleware": "8.6.3",
     "webpack-dev-server": "6.1.0",
-    "webpack-hot-middleware": "2.25.0",
+    "webpack-hot-middleware": "2.26.1",
     "webpack-merge": "4.2.2"
   },
   "devDependencies": {
